@@ -1,0 +1,2 @@
+# Emulador
+Protótipo PWA para iOS e Android usando [EmulatorJS](https://github.com/EmulatorJS/EmulatorJS). Selecione um console e importe uma ROM autorizada. Os jogos não integram este repositório. O motor externo é carregado via CDN; emulação offline, BIOS, persistência e compatibilidade ainda precisam ser validadas. Para publicar, configure Settings > Pages > Deploy from a branch > main / root. No iOS, abra no Safari e use Adicionar à Tela de Início. No Android, abra no Chrome. Não há APK ou IPA nesta versão.
